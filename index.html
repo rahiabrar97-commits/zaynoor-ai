@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8">
@@ -35,8 +35,8 @@ button.send{width:48px;height:48px;border-radius:50%;border:none;background:#007
 <button class="send" onclick="ask()">↑</button>
 <input type="file" id="fileInput" style="display:none">
 </div>
-<script>
-var API_KEY = ";
+<script> var
+API_KEY = “AQ.Ab8RN6IySGQLMfXqbHbdz1sV7INh_LYQZvRtq92VMrcq6fd8fA”;
 function toggleMenu(){
 var m = document.getElementById('menu');
 if(m.style.display == 'block'){ m.style.display = 'none'; } else { m.style.display = 'block'; }
@@ -62,7 +62,7 @@ var load = document.createElement('div');
 load.className = 'msg ai';
 load.textContent = 'Thinking...';
 chat.appendChild(load);
-fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent', {
+fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent', {
 method: 'POST',
 headers: {'Content-Type': 'application/json', 'x-goog-api-key': API_KEY},
 body: JSON.stringify({contents: [{parts: [{text: v}]}]})
